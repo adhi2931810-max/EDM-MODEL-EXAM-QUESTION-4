@@ -1,5 +1,5 @@
 # EDM-MODEL-EXAM-QUESTION-4
-## DATE : 29.11.2026
+## DATE : 30 11 2026 
 ## AIM
 
 To sketch the given drawing with dimensions using fusion 360 tool.
@@ -43,8 +43,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 <img width="1007" height="716" alt="image" src="https://github.com/user-attachments/assets/4028ef2a-de8e-47a6-88a3-8ae59c453956" />
 
 ## OUTPUT
+<img width="1003" height="725" alt="{4922A4A0-5848-4665-800C-5EBE6B5B049D}" src="https://github.com/user-attachments/assets/e550ba1a-4dc0-457c-a4cf-af6f3ac41c44" />
 
-<img width="1097" height="776" alt="image" src="https://github.com/user-attachments/assets/ff782d0b-76ad-432a-8a1c-72db5c8cccc0" />
 
 
 ## RESULT
